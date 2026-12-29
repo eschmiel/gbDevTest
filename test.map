@@ -1,0 +1,13 @@
+SUMMARY:
+	ROM0: 99 bytes used / 32669 free
+
+ROM0 bank #0:
+	SECTION: $0000-$0010 ($0011 bytes) ["main"]
+	         $0000 = main
+	SECTION: $0011-$0012 ($0002 bytes) ["sample"]
+	         $0011 = Initialize
+	         $0012 = Update
+	EMPTY: $0013-$00ff ($00ed bytes)
+	SECTION: $0100-$014f ($0050 bytes) ["header"]
+	EMPTY: $0150-$7fff ($7eb0 bytes)
+	TOTAL EMPTY: $7f9d bytes
